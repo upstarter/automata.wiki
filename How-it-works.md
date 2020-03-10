@@ -4,7 +4,7 @@
 #### High Level Overview
 
 ##### The Automata supervision tree(s)
-![automata supervision tree diagram](github.com/upstarter/automata/sup_tree.png)
+![automata supervision tree diagram](https://github.com/upstarter/automata/blob/master/sup_tree.png)
 
 There are 4 Layers in the supervision tree below the Application
 supervisor.
