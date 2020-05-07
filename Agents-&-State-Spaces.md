@@ -31,7 +31,7 @@ Needed to pass Turing test:
 - changes the agents current state of the world
 - based on state of world and knowledge(memory), it triggers actions through effectors
 
-#### Goal Based Agents (act to achieve goals)
+### Goal Based Agents (act to achieve goals)
 - information comes from sensors - percepts
 - changes the agents current state of the world
 - based on state of the world and knowledge(memory), it chooses actions and carries them out through effectors
