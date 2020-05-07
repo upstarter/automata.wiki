@@ -1,12 +1,13 @@
 Needed to pass Turing test:
-	- NLP
-	- Knowledge Representation
-		- state space
-		- blackboard
-		- working memory(short-term)
-		- long term memory (db, nosql, spark)
-	- Automated Reasoning
-	- Machine Learning
+
+- NLP
+- Knowledge Representation
+  - state space
+  - blackboard
+  - working memory(short-term)
+  - long term memory (db, nosql, spark)
+- Automated Reasoning
+- Machine Learning
 	
 ## Agents
 1. What is an Agent? Perceives env through sensors, execute actions using actuators
