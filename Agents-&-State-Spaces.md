@@ -1,4 +1,3 @@
-# Agents & State Spaces
 Needed to pass Turing test:
 	- NLP
 	- Knowledge Representation
