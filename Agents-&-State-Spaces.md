@@ -4,8 +4,8 @@ Needed to pass Turing test:
 - Knowledge Representation
   - state space
   - blackboard
-  - working memory(short-term)
-  - long term memory (db, nosql, spark)
+  - working memory(short-term, ETS)
+  - long term memory (mnesia, db, nosql, spark)
 - Automated Reasoning
 - Machine Learning
 	
