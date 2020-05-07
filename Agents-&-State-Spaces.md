@@ -5,7 +5,7 @@ Needed to pass Turing test:
   - state space
   - blackboard
   - working memory(short-term, ETS)
-  - long term memory (mnesia, db, cassandra, spark)
+  - long term memory (mnesia, db, cassandra)
 - Automated Reasoning
 - Machine Learning
 	
