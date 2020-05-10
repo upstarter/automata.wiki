@@ -9,7 +9,7 @@
     - graphical models (bayesian networks, etc.)
     - RL based (mdp, pompd, dec-pompd)
     - percept-based (c4 style percepts, or other)
-2. *Reasoning*: **Action Selection** options
+2. *Reasoning*: **Action Selection** capabilities options
     - decision trees
     - utility ai
     - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
