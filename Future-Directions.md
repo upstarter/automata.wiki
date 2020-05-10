@@ -1,10 +1,10 @@
 ## Abstract Agent Strategies ("Plug-ins system")
 ### Provide user / third-party strategies for:
-- agent deliberation/decisioning options (markov decision process, utility, c4 cognitive style, etc.)
-- agent working and long-term memory options (state-space formulations, blackboards, percept memories)
+- agent state space (environment) representation options (search based, markov decision process(mdp), pompd, decpompd, percept-based). Support all?
+- agent deliberation/decisioning options (utility, c4 cognitive style, percept-trees, etc.)
+- agent working and long-term memory options (state spaces, blackboards, percept memories)
 
 
 ### General
-- break up the system heartbeat(update cycle) into phases to improve designs, is there a general abstraction and will there be any needed system support?
+- break up the system heartbeat(update cycle) into supported abstract phases to improve designs?
 - offline learning?
-- meta-level control
