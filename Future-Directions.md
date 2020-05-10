@@ -1,3 +1,4 @@
-# Abstract Agent Strategies
+# Abstract Agent Strategies ("Plug-ins system")
 ## Provide user / third-party strategies for:
-- decisioning options (markov decision process, utility, c4 style percept-tree based) 
+- agent deliberation/decisioning options (markov decision process, utility, c4 cognitive style, etc.)
+- agent working and long-term memory options (state-space formulations, blackboard, percept memories)
