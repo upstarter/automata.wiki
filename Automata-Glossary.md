@@ -1,6 +1,6 @@
 ## Worlds
-- A world is made up of **Agents (automata)**, global(all-agents) & local(per-agent) **State 
-Spaces (environments)**.
+- A world is made up of **Agents (automata)** which interpret & act based on global(all-agents) & local(per-agent) **State 
+Spaces Representations (environments)**.
   - Potential names of global state-spaces shared across agents: *context*, *motif*.
   - Potential names of per-agent local state-spaces: *strata*, *motif*.
 
