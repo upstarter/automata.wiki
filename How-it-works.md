@@ -8,8 +8,10 @@
 
 #### The Automata supervision tree(s), [click to enlarge]
 (https://github.com/upstarter/automata/blob/master/sup_tree.png)
+
 There are 4 Layers in the supervision tree below the Application
 supervisor.
+
 ![automata supervision tree diagram](https://github.com/upstarter/automata/blob/master/sup_tree.png)
 
 ##### The Blackboard
