@@ -1,3 +1,4 @@
+## Read about the technologies underlying `Automata`
 
 ###### The core architecture
 
