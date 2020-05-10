@@ -12,10 +12,9 @@
     Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped.
 
 2. *Reasoning*: **Action Selection** capabilities options
-    - decision trees
     - utility ai
+    - graphical models (decision trees, bayesian, etc.)
     - RL based (mdp, adp, td-learning, q-learning)
-    - graphical models (bayesian, etc.)
     - c4 cognitive style (percept-trees and memories)
 3. *Knowledge*: **Working, Short-term and Long-term Memory** options
     - state spaces (Working Memory)
