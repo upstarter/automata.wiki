@@ -1,7 +1,7 @@
 > I skate to where the puck is going to be, not to where it has been. — Wayne Gretsky
 
 ## Agent Strategies
-### Potential custom third-party strategies:
+### Potential custom and/or third-party strategies:
 #### Note that each state space representation will likely have a corresponding action-selection and memory option so any strategies will be grouped.
 1. agent state space (environment) representation options ( Support all? )
     - search based (path finding — A*, etc.)
