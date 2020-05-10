@@ -9,8 +9,8 @@
     - percept-based (c4 style percepts, or other..)
 2. **Action Selection** options (*reasoning*)
     - decision trees
-    - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
     - utility ai
+    - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
     - c4 cognitive style (percept-trees and memories)
 3. **Working, Short-term and Long-term Memory** options (*knowledge*)
     - state spaces (working mem)
