@@ -1,4 +1,5 @@
 ## Example Espec
+```elixir
 defmodule ExampleSpec do
   use ESpec
 
@@ -38,3 +39,4 @@ defmodule ExampleSpec do
 
   pending "There are so many features to test!"
 end
+```
