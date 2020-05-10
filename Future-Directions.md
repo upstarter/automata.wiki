@@ -1,6 +1,6 @@
 ## Agent Strategies
 ### Potentially provide custom third-party strategies:
-#### Note that each state space representation will likely have a corresponding action-selection and memory option so any strategies come in groups.
+#### Note that each state space representation will likely have a corresponding action-selection and memory option so any strategies will be grouped.
 1. agent state space (environment) representation options ( Support all? )
     - search based (A*, etc.)
     - markov decision process(mdp, pompd, decpompd)
