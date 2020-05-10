@@ -2,9 +2,10 @@
 
 ## Agent Strategies
 ### Dimensions for builtin, custom built, and/or third-party strategies:
-##### Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped.
 
 1. *Environment*: **State Space** representation options
+##### Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped.
+
     - search based (A* path finding, etc.)
     - graphical models (bayesian networks, etc.)
     - RL based (mdp, pompd, dec-pompd)
