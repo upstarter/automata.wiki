@@ -1,10 +1,10 @@
 ## High Level Overview
 #### Directory Structure
 ##### `lib/automata/core/automaton`
-    - this is where all the code composing an agent is located and where the BT lifecycle is managed
+  - this is where all the code composing an agent is located and where the BT lifecycle is managed
 
 ##### `lib/automata/core/control`
-    - all the supervision code where agent lifecycles are managed
+  - all the supervision code where agent lifecycles are managed
 
 #### The Automata supervision tree(s)
 ![automata supervision tree diagram](https://github.com/upstarter/automata/blob/master/sup_tree.png)
