@@ -2,20 +2,24 @@
 
 ## Agent Strategies
 ### Potential custom builtin and/or third-party strategies:
-#### Note that each state space representation will likely have a corresponding action-selection and memory option so any strategies will be grouped.
-1. **State Space** (environment) representation options ( *Support all?* )
-    - search based & graphical models (A* path finding, etc.)
-    - RL based (mdp, pompd, dec-pompd)
-    - percept-based (c4 style percepts, or other..)
-2. **Action Selection** options (*reasoning*)
-    - decision trees
-    - utility ai
-    - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
-    - c4 cognitive style (percept-trees and memories)
-3. **Working, Short-term and Long-term Memory** options (*knowledge*)
-    - state spaces (working mem)
-    - blackboards (short term mem)
-    - percept memories (short & long term mem)
+##### Note that each state-space representation will likely have a corresponding action-selection and memory options so any strategies will be grouped.
+
+1. Environment Representations
+    - **State Space** representation options ( *Support all?* )
+        - search based & graphical models (A* path finding, etc.)
+        - RL based (mdp, pompd, dec-pompd)
+        - percept-based (c4 style percepts, or other..)
+2. Reasoning
+    - **Action Selection** options
+        - decision trees
+        - utility ai
+        - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
+        - c4 cognitive style (percept-trees and memories)
+3. Knowledge
+    - **Working, Short-term and Long-term Memory** options
+        - state spaces (working mem)
+        - blackboards (short term mem)
+        - percept memories (short & long term mem)
 
 
 ### General
