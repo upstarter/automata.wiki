@@ -1,11 +1,16 @@
 ## Worlds
-- A world is made up of **agents**(automata), global(all-agents) & local(per-agent) state spaces (environments), as well as environments interpreted from world states to be relevant to an agent and consumed only by that agent (potential names of local state spaces shared across agents: context, strata, motif).
+- A world is made up of **Agents (automata)**, global(all-agents) & local(per-agent) **State 
+Spaces (environments)**.
+  - Potential names of global state-spaces shared across agents: *context*, *motif*.
+  - Potential names of per-agent local state-spaces: *strata*, *motif*.
 
 ## Agents
-- In `Automata`, an `Automaton` is an agent with abstract superpowers. Our core team scours the literature on multi-agent and autonomous decentralized systems to detect common patterns and inter-relationships amongst key concepts in order to synthesize the best set of abstractions determined to be most generally valuable to trained AI architects.
+- In `Automata`, an `Automaton` is an Agent with abstract superpowers. Our core team scours the literature on multi-agent and autonomous decentralized systems to detect common patterns and inter-relationships amongst key concepts in order to synthesize the best set of abstractions determined to be most generally valuable to trained AI architects.
 
 
 ## Automata
+- A set of Agents configured by a World, each carrying out actions corresponding to a set of state-space representations (environments) unique to its goals. May be coordinated through a shared memory structure (blackboard).
+
 - Meta-level Control
     - Processing which is Triggered each heartbeat at the [automata level] to support agent interaction, and any potential network reorganization. Meta-level control is the ability of an agent to optimize its long term performance by choosing and sequencing its deliberation and execution actions appropriately.
 
