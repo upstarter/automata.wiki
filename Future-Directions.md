@@ -5,18 +5,18 @@
 ##### Note that each state-space representation will likely have a corresponding action-selection and memory options and vice versa, so any strategies will be grouped.
 
 1. Environemnt: **State Space** representation options ( *Support all?* )
-        - search based & graphical models (A* path finding, etc.)
-        - RL based (mdp, pompd, dec-pompd)
-        - percept-based (c4 style percepts, or other..)
+    - search based & graphical models (A* path finding, etc.)
+    - RL based (mdp, pompd, dec-pompd)
+    - percept-based (c4 style percepts, or other..)
 2. Reasoning: **Action Selection** options
-        - decision trees
-        - utility ai
-        - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
-        - c4 cognitive style (percept-trees and memories)
+    - decision trees
+    - utility ai
+    - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
+    - c4 cognitive style (percept-trees and memories)
 3. Knowledge: **Working, Short-term and Long-term Memory** options
-        - state spaces (working mem)
-        - blackboards (short term mem)
-        - percept memories (short & long term mem)
+    - state spaces (working mem)
+    - blackboards (short term mem)
+    - percept memories (short & long term mem)
 
 
 ### General
