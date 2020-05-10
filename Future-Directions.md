@@ -4,7 +4,7 @@
 ### Potential custom builtin and/or third-party strategies:
 #### Note that each state space representation will likely have a corresponding action-selection and memory option so any strategies will be grouped.
 1. **State Space** (environment) representation options ( *Support all?* )
-    - search based (path finding — A*, etc.)
+    - search based (path finding — graphical models, A*, etc.)
     - RL based (mdp, pompd, dec-pompd)
     - percept-based (c4 style percepts, or other..)
 2. **Action Selection** options (*reasoning*)
