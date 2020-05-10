@@ -2,14 +2,14 @@
 ### Potentially provide custom third-party strategies:
 #### Note that each state space representation will likely have a corresponding action-selection and memory option so any strategies will be grouped.
 1. agent state space (environment) representation options ( Support all? )
-    - search based (A*, etc.)
-    - markov decision process(mdp, pompd, decpompd)
-    - percept-based (c4 style percepts)
+    - search based (path finding — A*, etc.)
+    - markov decision process(active learning — mdp, pompd, dec-pompd)
+    - percept-based (c4 style percepts, or other..)
 2. agent action-selection options
     - decision trees
     - mdp / reinforcement learning (adp, td-learning)
     - utility ai
-    - c4 cognitive style(percept-trees)
+    - c4 cognitive style(percept-trees and memories)
 3. agent working and long-term memory options
     - state spaces
     - blackboards
