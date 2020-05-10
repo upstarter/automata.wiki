@@ -5,14 +5,14 @@
 #### Note that each state space representation will likely have a corresponding action-selection and memory option so any strategies will be grouped.
 1. agent state space (environment) representation options ( Support all? )
     - search based (path finding — A*, etc.)
-    - markov decision process(active learning — mdp, pompd, dec-pompd)
+    - RL based (mdp, pompd, dec-pompd)
     - percept-based (c4 style percepts, or other..)
-2. agent action-selection options
+2. agent action-selection options (reasoning)
     - decision trees
-    - mdp / reinforcement learning (adp, td-learning, q-learning, bayesian, etc.)
+    - RL based (mdp, adp, td-learning, q-learning, bayesian, etc.)
     - utility ai
-    - c4 cognitive style(percept-trees and memories)
-3. agent working and long-term memory options
+    - c4 cognitive style (percept-trees and memories)
+3. agent working and long-term memory options (knowledge)
     - state spaces (working mem)
     - blackboards (short term mem)
     - percept memories (short & long term mem)
