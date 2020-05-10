@@ -2,7 +2,7 @@
 
 ## Agent Strategies
 ### Dimensions for custom builtin and/or third-party strategies:
-##### Note that each state-space representation will likely have a corresponding action-selection and memory options so any strategies will be grouped.
+##### Note that each state-space representation will likely have a corresponding action-selection and memory options, *vis-a-vis*, so any strategies will be grouped.
 
 1. Environment Representations
     - **State Space** representation options ( *Support all?* )
