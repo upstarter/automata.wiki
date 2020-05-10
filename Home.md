@@ -1,7 +1,8 @@
 ## Welcome to the automata wiki!
 
-### Read About Automata
-- Agents & State Spaces [here](https://github.com/upstarter/automata/wiki/Agents-&-State-Spaces)
+### Automata Topics
+- [Agents & State Spaces](https://github.com/upstarter/automata/wiki/Agents-&-State-Spaces)
+- [Future Directions](https://github.com/upstarter/automata/wiki/Future-Directions)
 
 
 
