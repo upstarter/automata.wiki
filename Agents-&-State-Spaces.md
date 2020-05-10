@@ -3,7 +3,7 @@ Needed to pass Turing test:
 - NLP
 - Knowledge Representation
   - state space
-  - blackboard
+  - blackboard (ETS)
   - working memory(short-term, ETS)
   - long term memory (mnesia, db, cassandra)
 - Automated Reasoning
