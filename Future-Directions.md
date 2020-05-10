@@ -1,4 +1,4 @@
-> I skate to where the puck is going to be, not to where it has been.
+> I skate to where the puck is going to be, not to where it has been. — Wayne Gretsky
 
 ## Agent Strategies
 ### Potential custom third-party strategies:
