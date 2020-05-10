@@ -2,9 +2,9 @@
 ### Design Goals
 
 1. Handling Timeouts: user-configurable at composite and/or component level? It seems both would be useful.
-2. Reactive tree?:
-    1. do we run user-defined updates async and tick tree until complete (provides reactivity since if/when conditions for a previously processed node change it can be re-activated, overtaking currently running process further in the tree). If so, does this require resetting all the nodes, etc.?
-    2. Or do we run user-defined updates synchronously and tick only proceeds when processing complete
+2. Reactive tree:
+    1. How do we run user-defined updates async and tick tree until complete (provides reactivity since if/when conditions for a previously processed node change it can be re-activated, overtaking currently running process further in the tree). If so, does this require resetting all the nodes, etc.?
+
 3. Processed subtrees: when composite node fails/succeeds, what all needs to happen?
     1. sequence: how to stop previously scheduled ticks
 
