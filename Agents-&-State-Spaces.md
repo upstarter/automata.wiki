@@ -126,11 +126,11 @@ Basic Search Key Issues:
   8. SEARCH: is the process of imagining sequences of operators applied to the initial state, and checking which sequence reaches a goal state.
 
 ### State Space Search Lingo
-S: The full set of states
-S-sub-zero: the initial state, member of S
-A:S- -> S: set of operators
-G: the set of final states
-SEARCH PROBLEM: Find a sequence of actions which transforms the agent from the initial state to a goal state. 
+- S: The full set of states
+- S-sub-zero: the initial state, member of S
+- A:S- -> S: set of operators
+- G: the set of final states
+- SEARCH PROBLEM: Find a sequence of actions which transforms the agent from the initial state to a goal state. 
 	
   - formulate a problem as a state space search by showing the legal problem states, the legal operators, and the initial and goal states
   - a state is defined by the spec of the values of all attributes of interest in world
