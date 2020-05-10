@@ -4,10 +4,11 @@
 ### Dimensions for custom builtin and/or third-party strategies:
 ##### Note that each state-space representation will likely have a corresponding action-selection and memory options and vice versa, so any strategies will be grouped.
 
-1. *Environment*: **State Space** representation options ( *Support all?* )
-    - search based & graphical models (A* path finding, etc.)
+1. *Environment*: **State Space** representation options
+    - search based (A* path finding, etc.)
+    - graphical models (bayesian networks, etc.)
     - RL based (mdp, pompd, dec-pompd)
-    - percept-based (c4 style percepts, or other..)
+    - percept-based (c4 style percepts, or other)
 2. *Reasoning*: **Action Selection** options
     - decision trees
     - utility ai
