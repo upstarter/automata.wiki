@@ -1,13 +1,12 @@
 ## Agent Strategies
 ### Potentially provide custom third-party strategies for:
 1. agent state space (environment) representation options ( Support all? )
-    - search based
-    - markov decision process(mdp)
-    - pompd, decpompd
-    - percept-based
+    - search based (A*, etc.)
+    - markov decision process(mdp, pompd, decpompd)
+    - percept-based (c4 style percepts)
 2. agent action-selection options
     - decision trees
-    - mdp / reinforcement learning
+    - mdp / reinforcement learning (adp, td-learning)
     - utility ai
     - c4 cognitive style(percept-trees)
 3. agent working and long-term memory options
