@@ -6,7 +6,7 @@
 ##### `lib/automata/core/control`
   - all the supervision code where agent lifecycles are managed
 
-#### The Automata supervision tree(s), [click to enlarge](https://github.com/upstarter/automata/blob/master/sup_tree.png =250x250)
+#### The Automata supervision tree(s), [click to enlarge](https://github.com/upstarter/automata/blob/master/sup_tree.png | =250x250)
 
 There are 4 Layers in the supervision tree below the Application
 supervisor.
