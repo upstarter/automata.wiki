@@ -1,7 +1,7 @@
 > I skate to where the puck is going to be, not to where it has been. — Wayne Gretsky
 
 ## Agent Strategies
-### Potential custom builtin and/or third-party strategies:
+### Dimensions for custom builtin and/or third-party strategies:
 ##### Note that each state-space representation will likely have a corresponding action-selection and memory options so any strategies will be grouped.
 
 1. Environment Representations
