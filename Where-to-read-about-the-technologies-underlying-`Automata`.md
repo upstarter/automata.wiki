@@ -1,6 +1,3 @@
-## Welcome to the automata wiki!
-
-#### Where to read about the technologies underlying `Automata`:
 
 ###### The core architecture
 
