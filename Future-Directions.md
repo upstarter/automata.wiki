@@ -4,8 +4,10 @@
 ### Dimensions for builtin, custom built, and/or third-party strategies:
 
 1. *Environment*: **State Space** representation options
-    - graphical models (behavior trees, bayesian networks, etc.)
-    - search based (A* path finding, etc.)
+    - graphical models
+        - behavior trees
+        - search based
+        - bayesian networks
     - RL based (mdp, pompd, dec-pompd)
     - percept-based (c4 style percepts, or other)
 
