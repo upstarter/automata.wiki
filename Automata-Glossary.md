@@ -6,8 +6,8 @@
 
 
 ## Automata
-- MMLC
-    - MetaLevel Control
+- Meta-level Control
+    - Processing which is Triggered each heartbeat to support agent interaction, and any potential network reorganization. Meta-level control is the ability of an agent to optimize its long term performance by choosing and sequencing its deliberation and execution actions appropriately.
 
 ## Automaton
 - Belief State
