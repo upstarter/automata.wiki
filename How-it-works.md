@@ -11,7 +11,7 @@
 There are 4 Layers in the supervision tree below the Application
 supervisor.
 
-![automata supervision tree diagram](https://github.com/upstarter/automata/blob/master/sup_tree.png =250x250)
+![automata supervision tree diagram](https://github.com/upstarter/automata/blob/master/sup_tree.png | =250x250)
 
 ##### The Blackboard
 
