@@ -6,7 +6,7 @@
 1. *Environment*: **State Space** representation options
     1. graphical models
         1. behavior trees
-        2. search based
+        2. search based (ie. path finding)
         3. bayesian networks
     2. RL based (mdp, pompd, dec-pompd)
     3. percept-based (c4 style percepts, or other)
