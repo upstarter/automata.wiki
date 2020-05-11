@@ -1,7 +1,7 @@
 > I skate to where the puck is going to be, not to where it has been. — Wayne Gretsky
 
 ## Agent Strategies
-### Dimensions for builtin, user custom builds, and/or third-party strategies:
+### Dimensions for builtin, custom built, third-party strategies:
 
 1. *Environment*: **State Space** representation options
     - graphical models
