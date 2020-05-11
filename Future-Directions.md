@@ -4,24 +4,24 @@
 ### Dimensions for builtin, custom built, third-party strategies:
 
 1. *Environment*: **State Space** representation options
-    - graphical models
-        - behavior trees
-        - search based
-        - bayesian networks
-    - RL based (mdp, pompd, dec-pompd)
-    - percept-based (c4 style percepts, or other)
+    1. graphical models
+        1. behavior trees
+        2. search based
+        3. bayesian networks
+    2. RL based (mdp, pompd, dec-pompd)
+    3. percept-based (c4 style percepts, or other)
 
     Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped.
 
 2. *Reasoning*: **Action Selection** capabilities options
-    - utility ai
-    - graphical models (decision trees, bayesian, etc.)
-    - RL based (mdp, adp, td-learning, q-learning)
-    - c4 cognitive style (percept-trees and memories)
+    1. utility ai
+    2. graphical models (decision trees, bayesian, etc.)
+    3. RL based (mdp, adp, td-learning, q-learning)
+    4. c4 cognitive style (percept-trees and memories)
 3. *Knowledge*: **Working, Short-term and Long-term Memory** options
-    - state spaces (Working Memory)
-    - blackboards
-    - percept memories
+    1. state spaces (Working Memory)
+    2. blackboards
+    3. percept memories
 
 
 ### General
