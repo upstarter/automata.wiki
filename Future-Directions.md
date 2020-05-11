@@ -19,7 +19,7 @@
     3. RL based (mdp, adp, td-learning, q-learning)
     4. c4 cognitive style (percept-trees and memories)
 3. *Knowledge*: **Working, Short-term and Long-term Memory** options
-    1. state spaces (Working Memory)
+    1. custom state spaces (Working Memory)
     2. blackboards
     3. percept memories
 
