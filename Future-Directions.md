@@ -1,7 +1,7 @@
 > I skate to where the puck is going to be, not to where it has been. — Wayne Gretsky
 
 ## Agent Strategies
-### Priorities for builtin, custom built, third-party strategies:
+### Priorities for builtin, custom built, third-party automaton types:
 
 1. *Environment*: **State Space** representation options
     1. graphical models
