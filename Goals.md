@@ -6,7 +6,7 @@
     1. How do we run user-defined updates async and tick tree until complete (provides reactivity since if/when conditions for a previously processed node change it can be re-activated, overtaking currently running process further in the tree). If so, does this require resetting all the nodes, etc.?
 
 3. Processed subtrees: when composite node fails/succeeds, what all needs to happen?
-    1. sequence: how to stop previously scheduled ticks
+    1. sequence: stop previously scheduled ticks?
 
 ### Testing Goals
 1. Formulate Testing Strategy & Document
