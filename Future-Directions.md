@@ -16,7 +16,7 @@
 2. *Reasoning*: **Action Selection** capabilities options
     1. utility ai
     2. graphical models (decision trees, bayesian, etc.)
-    3. RL based (mdp, adp, td-learning, q-learning, deep learning)
+    3. RL based (mdp, adp, td-learning, deep q-learning)
     4. c4 cognitive style (percept-trees and memories)
 3. *Knowledge*: **Working, Short-term and Long-term Memory** options
     1. state spaces (Working Memory)
