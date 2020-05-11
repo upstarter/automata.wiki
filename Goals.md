@@ -15,3 +15,4 @@
 ### Short Term Goals
 - monitors: do we need to monitor the `Automata.AgentServer` and `Automaton.CompositeServer` so that when a consumer process crashes, the worker processes should have exits handled appropriately?
 - Define protocols / data flows amongst control processes with a [contract checker](https://www.youtube.com/watch?v=rQIE22e0cW8) between all (cc is also an anti-corruption layer? A.K.A. embedded schema).
+- abstractify BT's: allow current BT's to be swapped for other models according to [Future Directions](https://github.com/upstarter/automata/wiki/Future-Directions)
