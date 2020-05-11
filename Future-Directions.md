@@ -26,6 +26,6 @@
 
 ### General
 #### Behavior Trees
-    - break up the system heartbeat(update cycle) into supported abstract phases to improve designs?
+  - break up the system heartbeat(update cycle) into supported abstract phases to improve designs?
 
 - offline learning?
