@@ -1,3 +1,8 @@
+[Behavior Trees](https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control))
+are increasingly used in place of finite state machines (FSM's) and other AI
+control architectures due to improved properties of modularity, flexibility,
+reusability, and efficiency of implementation. They enable design/development scalability and efficiency.
+
 ## STANDARD DECISION SCHEMES
 
 ### PRIORITIZED-LIST
