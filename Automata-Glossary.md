@@ -7,7 +7,7 @@ Spaces Representations (environments)**.
   - Potential names of per-agent local state-spaces: *strata*, *motif*.
 
 ## Agents
-- Within a **World**, an **Agent (Automaton)** is represented as a Behavior Tree with access to **State Space Representations**, and configurable **Action Selection** and **Action Execution** capabilities.
+- Within a `World`, an **Agent** is represented as an `Automaton` with access to **State Space Representations**, and configurable **Action Selection** and **Action Execution** capabilities.
 
 
 ## Automata
