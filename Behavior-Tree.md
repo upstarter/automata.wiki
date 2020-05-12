@@ -1,6 +1,6 @@
 ## STANDARD DECISION SCHEMES:
 
-#### PRIORITIZED-LIST: march down a prioritized list of the children. The first
+### PRIORITIZED-LIST: march down a prioritized list of the children. The first
   one that can run, does, but higher-priority siblings can always interrupt
   the winner on subsequent ticks.
 
