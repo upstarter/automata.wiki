@@ -1,3 +1,5 @@
+## Performance Features:
+
 - Concurrency
   - The world is concurrent. For example: we see, hear, and move at the same time. Many global financial instruments are fluctuating at this instance. Concurrency was a core factor in the design of Erlang, making it easy to reason about and debug.
 - High availability
