@@ -1,4 +1,4 @@
-## Top 3 Goals (Team should not exceed 3 most important goals to focus on for now)
+## Top 3 Goals (Team should not exceed 7 most important goals to focus on for now)
 ### Design Goals
 
 1. Handling Timeouts: user-configurable at composite and/or component level? It seems both would be useful.
@@ -11,6 +11,7 @@
 
 3. Processed subtrees: when composite node fails/succeeds, what all needs to happen?
     1. sequence: stop previously scheduled ticks
+
 
 ### Testing Goals
 1. Formulate Testing Strategy & Document
