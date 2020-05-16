@@ -1,13 +1,10 @@
-Off-Policy VS On-Policy
-We can see that the major difference is that Q-Learning is using
+## Off-Policy VS On-Policy
 
-Q(S,A)←Q(S,A)+α[R+γmax_aQ(S′,a)−Q(S,A)]
+### We can see that the major difference is that Q-Learning is using
 
-to update Q value. While SARSA is using
+`Q(S,A)←Q(S,A)+α[R+γmax_aQ(S′,a)−Q(S,A)]` to update Q value. While SARSA is using
 
-Q(S,A)←Q(S,A)+α[R+γQ(S′,A′)−Q(S,A)]
-
-to update Q value.
+`Q(S,A)←Q(S,A)+α[R+γQ(S′,A′)−Q(S,A)]` to update Q value.
 
 Update policy is how your agent learns the optimal policy, and behavior policy is how it behaves.
 
