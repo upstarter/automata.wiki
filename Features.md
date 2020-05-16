@@ -17,3 +17,5 @@ Based on the Actor Model <sup>[1](#actorfootnote1)</sup>, a singular Elixir `Pro
   - A design goal of `Automata` is to allow high flexibility via extreme abstraction (to enable design space evolution, support diversity in applications)
 - Simplicity of Implementation
   - Elixir's meta-programming facilities enable very user-friendly API's so developers don't need to know the details of BT's or Automata Theory to get things done, and BT's themselves lend efficiency to the development value chain.
+
+1. <a name="actorfootnote1" href="https://arxiv.org/vc/arxiv/papers/1008/1008.1459v8.pdf">Actor Model</a>
