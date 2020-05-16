@@ -26,4 +26,4 @@ Learning optimal behavior without any model of the environment, for arbitrary MD
 ![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
 
 ## SARSA
-![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
+![sarsa](https://github.com/upstarter/automata/blob/master/sarsa.png)
