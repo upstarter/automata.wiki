@@ -22,14 +22,12 @@ Off policy means learning about the value of a policy other than the policy bein
 
 The reason that Q-learning is off-policy is that it updates its Q-values using the Q-value of the next state 𝑠′ and the greedy action 𝑎′. In other words, it estimates the return (total discounted future reward) for state-action pairs assuming a greedy policy were followed despite the fact that it's not following a greedy policy.
 
-The reason that SARSA is on-policy is that it updates its Q-values using the Q-value of the next state 𝑠′ and the current policy's action 𝑎″. It estimates the return for state-action pairs assuming the current policy continues to be followed.
-
-The distinction disappears if the current policy is a greedy policy. However, such an agent would not be good since it never explores.
-
 ## On-Policy (SARSA)
 On policy means learning about the value of a policy that is the same policy being used to generate the trajectory
 
-In SARSA, the agent learns the optimal policy and behaves using the same policy such as the ϵ-greedy policy. Because the update policy is the same as the behavior policy, SARSA is *on-policy*.
+The reason that SARSA is on-policy is that it updates its Q-values using the Q-value of the next state 𝑠′ and the current policy's action 𝑎″. It estimates the return for state-action pairs assuming the current policy continues to be followed.
+
+The distinction disappears if the current policy is a greedy policy. However, such an agent would not be good since it never explores.
 
 ### SARSA EXAMPLE
 ![sarsa](https://github.com/upstarter/automata/blob/master/sarsa.png)
