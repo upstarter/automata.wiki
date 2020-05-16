@@ -13,10 +13,10 @@ The [Deep Q-Network](https://towardsdatascience.com/qrash-course-deep-q-networks
 ## Q-LEARNING
 ![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
 
-## Off-Policy
+## Off-Policy (Q-LEARNING)
 Learning about the value of a policy other than the policy being used to generate the trajectory
 
-## On-Policy
+## On-Policy (SARSA)
 Learning about the value of a policy that is the same policy being used to generate the trajectory
 
 We can see that the major difference is that **Q-Learning** is using
