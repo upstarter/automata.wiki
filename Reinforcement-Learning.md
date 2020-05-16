@@ -20,7 +20,7 @@ how your agent behaves.
 ### Off-Policy (Q-LEARNING)
   > Or, how i learned to stop worrying and escaped the explore/exploit dilemma
 
-Off policy means learning about the value of a policy (*Update Policy*) other than the policy being used to generate the trajectory (*Behavior Policy*)
+Off policy means learning about the value of a policy (*Update Policy*) other than the policy being used to generate the trajectory (*Behavior Policy*). Finds a better policy than On-policy learning, but with worse performance (it .
 
 The reason that Q-learning is off-policy is that it updates its Q-values using the Q-value of the next state 𝑠′ and the greedy action 𝑎′. In other words, it estimates the return (total discounted future reward) for state-action pairs assuming a greedy policy were followed despite the fact that it's not following a greedy policy.
 
@@ -40,6 +40,13 @@ The distinction disappears if the current policy is a greedy policy. However, su
 - Why the name SARSA?: it is the only learning update that uses exactly these five things from the trajectory: S<sub>t</sub>, A<sub>t</sub>, R<sub>t + 1</sub>, S<sub>t + 1</sub>, A<sub>t + 1</sub>
 
 - Sarsa is equivalent to the TD(0) algorithm (Sutton 1988) when applied to state-action pairs rather than to states
+
+As an on-policy method, Semi-gradient Sarsa has good convergence properties
+  - if the function apx. is linear, it is:
+    - guaranteed convergent for prediction (fixed target policy)(Sutton 1988, Dayan 1992, Tsitsiklis & Van Roy 1997)
+    - guaranteed non-divergent for control, with bounded error (though may "chatter" — Gordon 1995)
+
+  - For general non-linear function approximation, there is on known counterexample, but it is very artificial and contrived
 
 #### What is an &epsilon;-greedy policy?
   - an &epsilon;-greedy policy is a stochastic policy that is usually greedy, but with small probability &epsilon; instead selects an option at random.
