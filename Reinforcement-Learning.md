@@ -37,6 +37,8 @@ The distinction disappears if the current policy is a greedy policy. However, su
 #### SARSA EXAMPLE
 ![sarsa](https://github.com/upstarter/automata/blob/master/sarsa.png)
 
+- SARSA is the only learning update that uses exactly these five things from the trajectory: S<sub>t</sub>, A<sub>t</sub>, R<sub>t + 1</sub>, S<sub>t + 1</sub>, A<sub>t + 1</sub>
+
 ## Function Approximation
 Represent an action-value function by a *paramaterized function approximator* with parameter &theta;
 > q(s,a,&Theta;) &asymp; q*(s,a) or q<sub>&pi;</sub>(s,a)
