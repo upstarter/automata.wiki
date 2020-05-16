@@ -39,7 +39,7 @@ The distinction disappears if the current policy is a greedy policy. However, su
 
 ## Function Approximation
 Represent an action-value function by a *paramaterized function approximator* with parameter &theta;
-> q(s,a,&Theta;) &asymp; q*(s,a)
+> q(s,a,&Theta;) &asymp; q*(s,a) or q<sub>&pi;</sub>(s,a)
 
 The approximator could be a deep neural network, with the weights being the parameter
   - or simply a *linear weighting of features*
