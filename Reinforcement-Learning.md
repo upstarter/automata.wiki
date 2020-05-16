@@ -1,7 +1,7 @@
 Off-Policy VS On-Policy
 We can see that the major difference is that Q-Learning is using
 
-Q(S,A)←Q(S,A)+α[R+γmaxaQ(S′,a)−Q(S,A)]
+Q(S,A)←Q(S,A)+α[R+γmax_aQ(S′,a)−Q(S,A)]
 
 to update Q value. While SARSA is using
 
