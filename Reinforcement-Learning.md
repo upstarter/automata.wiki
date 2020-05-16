@@ -20,6 +20,10 @@ In SARSA, the agent learns the optimal policy and behaves using the same policy 
 4. If desired, reduce the step-size parameter &alpha; over time
     > *Theorem*: For an appropriate choice of reduction in &alpha;, `Q` converges to `q`*, and its greedy policy to an optimal policy &pi;\*
 
+Learning optimal behavior without any model of the environment, for arbitrary MDPs!
+
+## Q-LEARNING
 ![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
 
-Learning optimal behavior without any model of the environment, for arbitrary MDPs!
+## SARSA
+![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
