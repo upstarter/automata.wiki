@@ -49,8 +49,7 @@ Guaranteed under prediction and control when function approximation is linear:
   - guaranteed convergent for when we want to know the value function of target policy ( Q* )(Sutton 1988, Dayan 1992, Tsitsiklis & Van Roy 1997)
 
 ##### Control
-  - when want to find the best policy ( Q&pi; )
-    - guaranteed non-divergent, with bounded error (though may "chatter" — Gordon 1995)
+  - guaranteed non-divergent when want to find the best policy ( Q&pi; ), with bounded error (though may "chatter" — Gordon 1995)
 
 
 For general non-linear function approximation, there is one known counterexample, but it is very artificial and contrived
