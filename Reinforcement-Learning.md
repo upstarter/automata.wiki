@@ -16,7 +16,7 @@ The [Deep Q-Network](https://towardsdatascience.com/qrash-course-deep-q-networks
 ## Off-Policy (Q-LEARNING)
   > Or, how i learned to stop worrying and escaped the explore/exploit dilemma
 
-Learning about the value of a policy other than the policy being used to generate the trajectory 
+Off policy means learning about the value of a policy other than the policy being used to generate the trajectory 
 
 **Update Policy** is how your agent learns the optimal policy, and **Behavior Policy** is how it behaves.
 
@@ -27,7 +27,7 @@ The reason that SARSA is on-policy is that it updates its Q-values using the Q-v
 The distinction disappears if the current policy is a greedy policy. However, such an agent would not be good since it never explores.
 
 ## On-Policy (SARSA)
-#### Learning about the value of a policy that is the same policy being used to generate the trajectory
+On policy means learning about the value of a policy that is the same policy being used to generate the trajectory
 
 In SARSA, the agent learns the optimal policy and behaves using the same policy such as the ϵ-greedy policy. Because the update policy is the same as the behavior policy, SARSA is *on-policy*.
 
