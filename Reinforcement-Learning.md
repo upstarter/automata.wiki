@@ -13,6 +13,8 @@ The [Deep Q-Network](https://towardsdatascience.com/qrash-course-deep-q-networks
 ### Q-LEARNING EXAMPLE
 ![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
 
+**Update Policy** is how your agent learns the optimal policy, and **Behavior Policy** is how it behaves.
+
 ## Off-Policy (Q-LEARNING)
 #### Learning about the value of a policy other than the policy being used to generate the trajectory
 
@@ -21,8 +23,6 @@ We can see that the major difference is that **Q-Learning** is using
 `Q(S,A)←Q(S,A)+α[R+γmax_aQ(S′,a)−Q(S,A)]` to update the Q value. While **SARSA** is using
 
 `Q(S,A)←Q(S,A)+α[R+γQ(S′,A′)−Q(S,A)]` to update the Q value.
-
-**Update Policy** is how your agent learns the optimal policy, and **Behavior Policy** is how it behaves.
 
 In Q-Learning, the agent learns the optimal policy using an absolute greedy policy and behaves using other policies such as ϵ-greedy policy. Because the update policy is different from the behavior policy, Q-Learning is *off-policy*.
 
