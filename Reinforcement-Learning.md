@@ -36,3 +36,7 @@ The distinction disappears if the current policy is a greedy policy. However, su
 
 #### SARSA EXAMPLE
 ![sarsa](https://github.com/upstarter/automata/blob/master/sarsa.png)
+
+## Function Approximation
+Represent an action-value function by a *paramaterized function approximator* with parameter &theta;
+> q(s,a,&theta) &asymp; q*(s,a)
