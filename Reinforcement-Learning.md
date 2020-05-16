@@ -14,7 +14,7 @@ The [Deep Q-Network](https://towardsdatascience.com/qrash-course-deep-q-networks
 ![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
 
 ## Off-Policy (Q-LEARNING)
-    > Or, how i learned to stop worrying and escape the explore/exploit dilemma
+  > Or, how i learned to stop worrying and escape the explore/exploit dilemma
 
 Learning about the value of a policy other than the policy being used to generate the trajectory 
 
