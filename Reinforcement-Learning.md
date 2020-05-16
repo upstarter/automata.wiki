@@ -13,7 +13,7 @@ In Q-Learning, the agent learns the optimal policy using an absolute greedy poli
 In SARSA, the agent learns the optimal policy and behaves using the same policy such as the ϵ-greedy policy. Because the update policy is the same as the behavior policy, SARSA is *on-policy*.
 
 ## Q-learning, the simplest RL algorithm
-1. initialize an array `Q(s, a)` arbitrarily (zeros, guesses)
+1. initialize an *state-action table* (array) `Q(s, a)` arbitrarily (zeros, guesses)
 2. Choose actions in any way, perhaps based on `Q`, such that all actions are taken in all state (infinitely often in the limit)
 3. On each time step, change one element of the array:
     > &delta;Q(S<sub>t</sub>, A<sub>t</sub>) = &alpha;( R<sub>t+1</sub> + &gamma;max<sub>a</sub> Q(S<sub>t+1</sub>, a) = Q(S<sub>t</sub>, A<sub>t</sub>) )
