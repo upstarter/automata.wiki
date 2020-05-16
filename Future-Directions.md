@@ -8,11 +8,8 @@
         1. behavior trees (**current**)
         2. search based (path finding, etc.)
         3. monte carlo, bayesian networks
-    2. RL based (mdp, pompd, dec-pompd)
+    2. RL based ([Predictive State Representations](http://web.eecs.umich.edu/~baveja/Papers/psr.pdf), mdp, pompd, dec-pompd)
     3. percept-based (c4 style percepts, etc.)
-    4. Predictive State Representations - a dynamical system can be usefully represented by multi-step, action-conditional predictions of future observations. State representations that are grounded in data in this
-way may be easier to learn, generalize better, and be less dependent on accurate prior models than, for example, POMDP.
-
 
     Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped.
 
