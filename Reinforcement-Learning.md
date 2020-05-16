@@ -39,14 +39,21 @@ The distinction disappears if the current policy is a greedy policy. However, su
 
 - Why the name SARSA?: it is the only learning update that uses exactly these five things from the trajectory: S<sub>t</sub>, A<sub>t</sub>, R<sub>t + 1</sub>, S<sub>t + 1</sub>, A<sub>t + 1</sub>
 
-- Sarsa is equivalent to the TD(0) algorithm (Sutton 1988) when applied to state-action pairs rather than to states
+- Sarsa is equivalent to the TD( 0 ) algorithm (Sutton 1988) when applied to state-action pairs rather than to states
 
-As an on-policy method, Semi-gradient Sarsa has good convergence properties
-  - if the function apx. is linear, it is:
-    - guaranteed convergent for prediction (fixed target policy)(Sutton 1988, Dayan 1992, Tsitsiklis & Van Roy 1997)
-    - guaranteed non-divergent for control, with bounded error (though may "chatter" — Gordon 1995)
+#### As an on-policy method, Semi-gradient Sarsa has good convergence properties
 
-  - For general non-linear function approximation, there is on known counterexample, but it is very artificial and contrived
+Guaranteed under prediction and control when function approximation is linear:
+
+##### Prediction
+  - guaranteed convergent for when we want to know the value function of target policy ( Q* )(Sutton 1988, Dayan 1992, Tsitsiklis & Van Roy 1997)
+
+##### Control
+  - when want to find the best policy ( Q&pi; )
+    - guaranteed non-divergent, with bounded error (though may "chatter" — Gordon 1995)
+
+
+For general non-linear function approximation, there is one known counterexample, but it is very artificial and contrived
 
 #### What is an &epsilon;-greedy policy?
   - an &epsilon;-greedy policy is a stochastic policy that is usually greedy, but with small probability &epsilon; instead selects an option at random.
