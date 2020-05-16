@@ -31,5 +31,5 @@ Learning about the value of a policy that is the same policy being used to gener
 
 In SARSA, the agent learns the optimal policy and behaves using the same policy such as the ϵ-greedy policy. Because the update policy is the same as the behavior policy, SARSA is *on-policy*.
 
-## SARSA
+### SARSA EXAMPLE
 ![sarsa](https://github.com/upstarter/automata/blob/master/sarsa.png)
