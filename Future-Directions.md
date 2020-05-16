@@ -11,12 +11,12 @@
     2. RL based ([Predictive State Representations](http://web.eecs.umich.edu/~baveja/Papers/psr.pdf), mdp, pompd, dec-pompd)
     3. percept-based (c4 style percepts, etc.)
 
-    Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped.
+    Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped. (*Optimal Sequential Decisions*, etc.)
 
 2. *Reasoning*: **Action Selection** capabilities options
     1. utility ai
     2. graphical models (decision trees, bayesian, etc.)
-    3. RL based (*Optimal Sequential Decisions*) (mdp, adp, td-learning, deep q-learning)
+    3. RL based (mdp, adp, td-learning, deep q-learning)
     4. c4 cognitive style (percept-trees and memories)
 3. *Knowledge*: **Working, Short-term and Long-term Memory** options
     1. state spaces (Working Memory)
