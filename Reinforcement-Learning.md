@@ -6,7 +6,7 @@
 
 `Q(S,A)←Q(S,A)+α[R+γQ(S′,A′)−Q(S,A)]` to update Q value.
 
-Update policy is how your agent learns the optimal policy, and behavior policy is how it behaves.
+**Update Policy** is how your agent learns the optimal policy, and **Behavior Policy** is how it behaves.
 
 In Q-Learning, the agent learns the optimal policy using an absolute greedy policy and behaves using other policies such as ϵ-greedy policy. Because the update policy is different from the behavior policy, Q-Learning is *off-policy*.
 
