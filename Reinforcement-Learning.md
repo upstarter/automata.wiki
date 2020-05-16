@@ -43,6 +43,7 @@ The distinction disappears if the current policy is a greedy policy. However, su
 
 #### What is an &epsilon;-greedy policy?
   - an &epsilon;-greedy policy is a stochastic policy that is usually greedy, but with small probability &epsilon; instead selects an option at random.
+  - hacky way to get exploration, as when acting at random, we will explore
 
 ## Function Approximation
 Represent an action-value function by a *paramaterized function approximator* with parameter &theta;
