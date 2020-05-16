@@ -1,7 +1,7 @@
 In `Automata`, an `Automaton` is an Agent with abstract superpowers. Our core team scours the literature on multi-agent and autonomous decentralized systems to detect common patterns and inter-relationships amongst key concepts in order to synthesize the best set of abstractions determined to be most generally valuable to trained AI architects.
 
 ## Worlds
-- A **World** is made up of **Agents (automata)** which interpret & act based on global(all-agents) & local(per-agent) **Obervations** from the **World** with which agent converts observation into its estimate of the next **State Spaces Representation** for the **World**.
+- A **World** is made up of **Agents (automata)** which interpret & act based on global(all-agents) & local(per-agent) **Obervations** (*State Space Representations*) from the **World**.
   - update process produces next state based on most recent observation and most recent action
   - Potential names of global state-spaces shared across agents: *context*, *motif*.
   - Potential names of per-agent local state-spaces: *strata*, *motif*.
