@@ -13,9 +13,9 @@ The [Deep Q-Network](https://towardsdatascience.com/qrash-course-deep-q-networks
 ### Q-LEARNING EXAMPLE
 ![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
 
-**Update Policy** is how your agent learns the optimal policy, and **Behavior Policy** is how it behaves.
-
 ## Off-Policy (Q-LEARNING)
+#### **Update Policy** is how your agent learns the optimal policy, and **Behavior Policy** is how it behaves.
+
 #### Learning about the value of a policy other than the policy being used to generate the trajectory
 
 We can see that the major difference is that **Q-Learning** is using
