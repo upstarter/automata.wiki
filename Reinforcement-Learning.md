@@ -22,6 +22,8 @@ In SARSA, the agent learns the optimal policy and behaves using the same policy 
 
 Learning optimal behavior without any model of the environment, for arbitrary MDPs!
 
+The [Deep Q-Network](https://towardsdatascience.com/qrash-course-deep-q-networks-from-the-ground-up-1bbda41d3677) variant (which is sometimes even referred to simply as Deep Q-Learning or just Q-Learning) replaces the state-action table with a neural network in order to cope with large-scale tasks, where the number of possible state-action pairs can be enormous.
+
 ## Q-LEARNING
 ![q-learning](https://github.com/upstarter/automata/blob/master/q-learning.png)
 
