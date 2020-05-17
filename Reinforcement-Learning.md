@@ -1,3 +1,11 @@
+## Rewards and Values
+Whereas the reward signal indicates what is good in an immediate sense, a value
+function specifies what is good in the long run.
+
+Roughly speaking, the value of a state is the total amount of reward an agent can expect to accumulate over the future, starting from that state. 
+
+Whereas rewards determine the immediate, intrinsic desirability of environmental states, values indicate the long-term desirability of states after taking into account the states that are likely to follow and the rewards available in those states.
+
 ## Q-learning, the simplest RL algorithm
 1. initialize a *state-action table* (array) `Q(s, a)` arbitrarily (zeros, guesses)
 2. Choose actions in any way, perhaps based on `Q`, such that all actions are taken in all state (infinitely often in the limit)
