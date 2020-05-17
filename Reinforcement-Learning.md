@@ -1,3 +1,16 @@
+## The many dimensions of RL
+### Problems
+  - prediction vs. control
+  - MDP's vs. Bandits (one state, non-sequential)
+
+### Methods
+  - Tabular vs. Function Approximation
+  - On-Policy vs. Off-Policy
+  - Bootstrapping vs. Monte Carlo (unified by eligibility traces)
+  - Model-based vs. Model-free
+  - Value-based vs. Policy-based
+
+
 Agent state is a feature vector
   - x<sub>t</sub> = state_update(x<sub>t-1</sub>, A<sub>t-1</sub>, O<sub>t</sub>)
   - O<sub>t</sub> = Observation at time t
