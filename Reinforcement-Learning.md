@@ -11,12 +11,12 @@ the most important thing that has been learned about reinforcement learning over
 last six decades." — Richard Sutton
 
 ## Q-learning, the simplest RL algorithm
-1. initialize a *state-action table* (array) `Q(s, a)` arbitrarily (zeros, guesses)
-2. Choose actions in any way, perhaps based on `Q`, such that all actions are taken in all state (infinitely often in the limit)
+1. initialize a *state-action table* (array) 𝑄(𝑠,𝑎) arbitrarily (zeros, guesses)
+2. Choose actions in any way, perhaps based on 𝑄, such that all actions are taken in all state (infinitely often in the limit)
 3. On each time step, change one element of the array:
-    > &delta;Q( S<sub>t</sub>, A<sub>t</sub> ) = &alpha;( R<sub>t+1</sub> + &gamma;max<sub>a</sub> Q(S<sub>t+1</sub>, a ) = Q( S<sub>t</sub>, A<sub>t</sub> ) )
+    > &delta;𝑄( S<sub>t</sub>, A<sub>t</sub> ) = &alpha;( R<sub>t+1</sub> + &gamma;max<sub>a</sub> 𝑄(S<sub>t+1</sub>, a ) = 𝑄( S<sub>t</sub>, A<sub>t</sub> ) )
 4. If desired, reduce the step-size parameter &alpha; over time
-    > *Theorem*: For an appropriate choice of reduction in &alpha;, `Q` converges to `q`*, and its greedy policy to an optimal policy &pi;\*
+    > *Theorem*: For an appropriate choice of reduction in &alpha;, 𝑄 converges to `q`*, and its greedy policy to an optimal policy &pi;\*
 
 Learning optimal behavior without any model of the environment, for arbitrary MDPs!
 
