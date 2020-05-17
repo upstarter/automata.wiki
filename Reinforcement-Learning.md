@@ -11,7 +11,9 @@
   - Value-based vs. Policy-based
 
 *And yet it there is still a unified convergence*
+
 **All the *vs.'s* can be turned into *and's***
+
 ## Rewards and Values
 Whereas the reward signal (`R`, a distribution over all states `S`) indicates what is good in an immediate sense, a value function (`V`, a distribution over all states `S`) specifies what is good in the long run.
 
