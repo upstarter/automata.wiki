@@ -1,6 +1,12 @@
 ## State
 - formally, state is a function of history, S<sub>t</sub> = f( H<sub>t</sub> )
 
+### Two Types
+  - Environment State S<sup>e</sup><sub>t</sub> is the environments private state representation
+  - i.e. whatever data the environment uses to pick the next observation/reward
+  - The environment stats is not usually visible to the agent
+  - Even if S<sup>e</sup><sub>t</sub> is visible, it may contain irrelevant information
+
 Needed to pass Turing test:
 
 - NLP
