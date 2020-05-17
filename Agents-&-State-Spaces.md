@@ -1,19 +1,23 @@
 ## State
 - formally, state is a function of history, S<sub>t</sub> = f( H<sub>t</sub> )
 
-### Two Types
+### Three Types
   - #### Environment
     - Environment State S<sup>e</sup><sub>t</sub> is the environments private state representation
     - i.e. whatever data the environment uses to pick the next observation/reward to emit
     - The environment stats is not usually visible to the agent
     - Even if S<sup>e</sup><sub>t</sub> is visible, it may contain irrelevant information
 
-  - #### Environment
-    - Environment State S<sup>a</sup><sub>t</sub> is the agents internal state representation
+  - #### Agent
+    - Agent State S<sup>a</sup><sub>t</sub> is the agents internal state representation
     - i.e. whatever data the agent uses to pick the next action
     - i.e. it is the information used by RL algorithms
     - It can be any function of history:
         - S<sup>a</sup><sub>t</sub> = f( H<sub>t</sub> )
+
+  - #### Information (Markov State)
+    - history can be thrown away, current state contains compact representation of history
+      
 
 Needed to pass Turing test:
 
