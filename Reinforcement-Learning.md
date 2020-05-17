@@ -14,12 +14,12 @@
 
 **All the *vs.'s* can be turned into *and's***
 
-## Prediction
-Evaluate a future
+## Prediction Problem
+Evaluate a future. How much reward will agent get following a given policy?
   - Given a policy
 
-## Control
-Optimise a future
+## Control Problem
+Optimise a future. What is the optimal policy for achieving the goal?
   - Find the best policy
 
 *Often, we need to solve the **prediction** problem to solve the **control** problem*
