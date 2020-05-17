@@ -105,4 +105,4 @@ The approximator could be a deep neural network, with the weights being the para
   - The problems of temporal abstraction can be divided into three classes, increasing in difficulty:
     - representing temporal abstractions (e.g. by options)
     - learning temporal abstractions (e.g. by off-policy methods)
-    - discovering temporal abstractions and selecting among them
+    - discovering temporal abstractions and selecting among them, including lookaheads AND histories
