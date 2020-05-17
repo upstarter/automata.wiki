@@ -31,5 +31,6 @@
 - offline learning?
 
 ### RL Example Tutorials
+- grid world
 - optimize an investment portfolio
 - trade currencies
