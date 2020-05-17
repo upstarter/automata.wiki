@@ -1,3 +1,7 @@
+Agent state is a feature vector
+  - x<sub>t</sub> = `state_update(`x<sub>t-1</sub>, A<sub>t-1</sub>, O<sub>t</sub>)
+  - O<sub>t</sub> = Observation at time t
+
 ## Rewards and Values
 Whereas the reward signal (`R`, a distribution over all states `S`) indicates what is good in an immediate sense, a value function (`V`, a distribution over all states `S`) specifies what is good in the long run.
 
