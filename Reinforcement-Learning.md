@@ -102,7 +102,7 @@ For general non-linear function approximation, there is one known counterexample
   - an &epsilon;-greedy policy is a stochastic policy that is usually greedy, but with small probability &epsilon; instead selects an option at random.
   - hacky way to get exploration, as when acting at random, we will explore
 
-## Function Approximation
+## Value Function Approximation
 Represent an action-value function by a *paramaterized function approximator* with parameter &theta;
 > q(s,a,&Theta;) &asymp; q*(s,a) or q<sub>&pi;</sub>(s,a)
 
