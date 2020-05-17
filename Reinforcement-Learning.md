@@ -98,3 +98,11 @@ Represent an action-value function by a *paramaterized function approximator* wi
 
 The approximator could be a deep neural network, with the weights being the parameter
   - or simply a *linear weighting of features*
+
+## Temporal Abstraction
+  - Function approximation abstracts over state, but we also need to abstract over time
+  - There are several approaches, including framework of **options** — macro-actions of extended and variable duration that can nevertheless interoperate with primitive actions in DP planning methods and TD learning methods.
+  - The problems of temporal abstraction can be divided into three classes, increasing in difficulty:
+    - representing temporal abstractions (e.g. by options)
+    - learning temporal abstractions (e.g. by off-policy methods)
+    - discovering temporal abstractions and selecting among them
