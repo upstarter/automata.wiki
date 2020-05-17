@@ -1,9 +1,9 @@
 ## The many dimensions of RL
-### Problems
+### Problem Dimension
   - prediction vs. control
   - MDP's vs. Bandits (one state, non-sequential)
 
-### Methods
+### Methods Dimension (Algorithms, Solutions)
   - Tabular vs. Function Approximation
   - On-Policy vs. Off-Policy
   - Bootstrapping vs. Monte Carlo (unified by eligibility traces)
