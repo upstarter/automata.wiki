@@ -1,5 +1,5 @@
 Agent state is a feature vector
-  - x<sub>t</sub> = `state_update(`x<sub>t-1</sub>, A<sub>t-1</sub>, O<sub>t</sub>)
+  - x<sub>t</sub> = state_update(x<sub>t-1</sub>, A<sub>t-1</sub>, O<sub>t</sub>)
   - O<sub>t</sub> = Observation at time t
 
 ## Rewards and Values
