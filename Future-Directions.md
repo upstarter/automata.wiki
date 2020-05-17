@@ -29,3 +29,7 @@
   - break up the system heartbeat(update cycle) into supported abstract phases to improve designs?
 
 - offline learning?
+
+### RL Example Tutorials
+- optimize an investment portfolio
+- trade currencies
