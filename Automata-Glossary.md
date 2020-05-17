@@ -7,7 +7,7 @@ In `Automata`, an `Automaton` is an Agent with abstract superpowers. Our core te
   - Potential names of per-agent local state-spaces: *strata*, *motif*.
 
 ## Ontology
--  An **Ontology** is for highest level meta representations for a **World**. It gives us a way to provide shared goals, beliefs, features. Ontological working memory can be used to describe inter-relations in terms of perspectives, constraints, environs, stratified classes of objects/agents and their types, objective and predictive representations
+-  An **Ontology** contains the highest level representations designed for a **World**. It gives us a way to provide shared goals, beliefs, features. Ontological working memory can be used to describe inter-relations in terms of perspectives, constraints, environs, stratified classes of objects/agents and their types, objective and predictive representations
 
 ## Environ
 - The representations describing the **World** in its **Ontology** may determine the initial **Environs** and their representations and vice versa, they are dependent and can be mixed and matched.
