@@ -1,6 +1,5 @@
 ## Rewards and Values
-Whereas the reward signal indicates what is good in an immediate sense, a value
-function specifies what is good in the long run.
+Whereas the reward signal (`R`, a distribution over all states `S`) indicates what is good in an immediate sense, a value function (`V`, a distribution over all states `S`) specifies what is good in the long run.
 
 Roughly speaking, the value of a state is the total amount of reward an agent can expect to accumulate over the future, starting from that state. 
 
