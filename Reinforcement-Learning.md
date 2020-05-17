@@ -11,10 +11,6 @@
   - Value-based vs. Policy-based
 
 
-Agent state is a feature vector
-  - x<sub>t</sub> = state_update(x<sub>t-1</sub>, A<sub>t-1</sub>, O<sub>t</sub>)
-  - O<sub>t</sub> = Observation at time t
-
 ## Rewards and Values
 Whereas the reward signal (`R`, a distribution over all states `S`) indicates what is good in an immediate sense, a value function (`V`, a distribution over all states `S`) specifies what is good in the long run.
 
@@ -36,6 +32,10 @@ last six decades." — Richard Sutton
     > *Theorem*: For an appropriate choice of reduction in &alpha;, 𝑄 converges to `q`*, and its greedy policy to an optimal policy &pi;\*
 
 Learning optimal behavior without any model of the environment, for arbitrary MDPs!
+
+Agent state is a feature vector
+  - x<sub>t</sub> = state_update(x<sub>t-1</sub>, A<sub>t-1</sub>, O<sub>t</sub>)
+  - O<sub>t</sub> = Observation at time t
 
 The [Deep Q-Network](https://towardsdatascience.com/qrash-course-deep-q-networks-from-the-ground-up-1bbda41d3677) variant (which is sometimes even referred to simply as Deep Q-Learning or just Q-Learning) replaces the state-action table with a neural network in order to cope with large-scale tasks, where the number of possible state-action pairs can be enormous.
 
