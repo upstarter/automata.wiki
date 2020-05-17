@@ -1,3 +1,6 @@
+## State
+- formally, state is a function of history, S<sub>t</sub> = f( H<sub>t</sub> )
+
 Needed to pass Turing test:
 
 - NLP
