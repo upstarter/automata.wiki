@@ -46,12 +46,11 @@ The reason that Q-learning is off-policy is that it updates its Q-values using t
 ### On-Policy (SARSA)
 On policy means learning about the value of a policy (*Update Policy*) that is the same policy being used to generate the trajectory (*Behavior Policy*). On-policy methods estimate the value of a policy while using it for control.
 
+**On-policy** methods perform better (more reward per episode) but find worse policies than **Off-policy** methods. (see cliff-walking example, Sutton, where Sarsa gets more reward per episode but Q-learning is better at finding optimal path)
+
 The reason that SARSA is on-policy is that it updates its Q-values using the Q-value of the next state 𝑠′ and the current policy's action 𝑎″. It estimates the return for state-action pairs assuming the current policy continues to be followed.
 
 The distinction disappears if the current policy is a greedy policy. However, such an agent would not be good since it never explores.
-
-**On-policy** methods perform better (more reward per episode) but find worse policies than **Off-policy** methods. (see cliff-walking example, Sutton, where Sarsa gets more reward per episode but Q-learning is better at finding optimal path)
-
 
 #### SARSA EXAMPLE
 ![sarsa](https://github.com/upstarter/automata/blob/master/sarsa.png)
