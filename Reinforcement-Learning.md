@@ -14,6 +14,16 @@
 
 **All the *vs.'s* can be turned into *and's***
 
+## Prediction
+Evaluate a future
+  - Given a policy
+
+## Control
+Optimise a future
+  - Find the best policy
+
+*Often, we need to solve the **prediction** problem to solve the **control** problem*
+
 ## Rewards and Values
 Whereas the reward signal (`R`, a distribution over all states `S`) indicates what is good in an immediate sense, a value function (`V`, a distribution over all states `S`) specifies what is good in the long run.
 
