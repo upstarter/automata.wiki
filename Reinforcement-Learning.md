@@ -52,7 +52,7 @@ how your agent behaves.
 ### Off-Policy (Q-LEARNING)
   > Or, how i learned to stop worrying and escaped the explore/exploit dilemma
 
-Off policy means learning about the value of a policy (*Update Policy*) other than the policy being used to generate the trajectory (*Behavior Policy*). Finds a better policy than On-policy learning, but with worse performance (it .
+Off policy means learning about the value of a policy (*Update Policy*) other than the policy being used to generate the trajectory (*Behavior Policy*). Finds a better policy than On-policy learning, but with worse performance.
 
 The reason that Q-learning is off-policy is that it updates its Q-values using the Q-value of the next state 𝑠′ and the greedy action 𝑎′. In other words, it estimates the return (total discounted future reward) for state-action pairs assuming a greedy policy were followed despite the fact that it's not following a greedy policy.
 
