@@ -50,6 +50,9 @@ The reason that SARSA is on-policy is that it updates its Q-values using the Q-v
 
 The distinction disappears if the current policy is a greedy policy. However, such an agent would not be good since it never explores.
 
+**On-policy** methods perform better (more reward per episode) but find worse policies than **Off-policy** methods. (see cliff-walking example, Sutton, where Sarsa gets more reward per episode but Q-learning is better at finding optimal path)
+
+
 #### SARSA EXAMPLE
 ![sarsa](https://github.com/upstarter/automata/blob/master/sarsa.png)
 
