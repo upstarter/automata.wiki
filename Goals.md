@@ -1,4 +1,6 @@
-## Top 3 Goals (Team should not exceed 7 most important goals on Behavior Tree (BT) to focus on for now)
+## Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
+
+## Top Goals ( less than 7 most important things to focus on for finishing Behavior Tree (BT) )
 ### Design Goals for Behavior Tree
 
 1. Handling Timeouts: user-configurable at composite and/or component level? It seems both would be useful.
