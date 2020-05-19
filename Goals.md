@@ -24,4 +24,4 @@ Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
 ## Goal Backlog
 ### Short Term Goals
 - monitors: do we need to monitor the `Automata.AgentServer` and `Automaton.CompositeServer` so that when a consumer process crashes, the worker processes should have exits handled appropriately?
-- Define protocols / data flows amongst control processes with a [contract checker](https://www.youtube.com/watch?v=rQIE22e0cW8) between all (cc is also an anti-corruption layer? A.K.A. embedded schema).
+- Define protocols / data flows amongst control processes with a [contract checker](https://www.youtube.com/watch?v=rQIE22e0cW8) between all (cc is also an [anti-corruption layer](https://youtu.be/k_xDi7zAcNM?t=1591)? A.K.A. embedded schema).
