@@ -1,5 +1,5 @@
-## Top 3 Goals (Team should not exceed 7 most important goals to focus on for now)
-### Design Goals
+## Top 3 Goals (Team should not exceed 7 most important goals on Behavior Tree (BT) to focus on for now)
+### Design Goals for Behavior Tree
 
 1. Handling Timeouts: user-configurable at composite and/or component level? It seems both would be useful.
 2. Reactive tree:
