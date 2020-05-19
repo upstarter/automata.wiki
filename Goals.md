@@ -1,4 +1,4 @@
-## Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
+Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
 
 ## Top Goals ( less than 7 most important things to focus on for finishing Behavior Tree (BT) )
 ### Design Goals for Behavior Tree
