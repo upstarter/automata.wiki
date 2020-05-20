@@ -10,9 +10,9 @@
   - Model-based vs. Model-free
   - Value-based vs. Policy-based
 
-*And yet it there is still a unified convergence*
+*And yet there is still a unified convergence*
 
-**All the *vs.'s* can be turned into *and's***
+**All the *vs.'s* above can be turned into *and's***
 
 ## Prediction Problem
 Evaluate a future. How much reward will agent get following a given policy?
