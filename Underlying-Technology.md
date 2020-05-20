@@ -24,7 +24,7 @@
 
 - [Elixir Behavior Tree](https://github.com/jschomay/elixir-behavior-tree) and the corresponding [elixirconf talk](https://elixirforum.com/t/39-elixirconf-us-2018-behavior-trees-and-battleship-tapping-into-the-power-of-advanced-data-structures-jeff-schomay/16785)
 
-- [BT AI](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees)
+- [Unified BT Framework](http://www.csc.kth.se/~almc/pdf/unified_bt_framework.pdf)
 
 - [Lessons Learned on previous attempts](https://takinginitiative.wordpress.com/tag/behavior-trees/)
 
