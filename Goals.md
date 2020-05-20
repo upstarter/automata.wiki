@@ -7,7 +7,7 @@ Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
 2. Reactive tree:
     1. update tree asynchrounously (using cast where call is now, e.g. ticking composite children)
         - provides reactivity since if/when conditions for a previously processed node change it can be re-activated
-        - we acheive reactivity via [monitoring](https://takinginitiative.wordpress.com/tag/behavior-trees/) nodes, e.g. create a new decorator called a “Monitor”. This decorator had an interesting behavior in that when encountering a Monitor decorator, we would evaluate its child node and store the result of that evaluation (just as before) but the monitor would also register itself to a “monitored nodes list”. During async updates after we registered the monitor nodes, we would evaluate all registered monitor nodes in the tree before the tree evaluation step. This simple mechanism allows us to maintain the reactivity of the tree but also prevents us from doing a lot of redundant work.
+        - we acheive reactivity via [monitoring](https://takinginitiative.wordpress.com/tag/behavior-trees/) nodes: Create a new decorator called a “Monitor”. This decorator had an interesting behavior in that when encountering a Monitor decorator, we would evaluate its child node and store the result of that evaluation (just as before) but the monitor would also register itself to a “monitored nodes list”. During async updates after we registered the monitor nodes, we would evaluate all registered monitor nodes in the tree before the tree evaluation step. This simple mechanism allows us to maintain the reactivity of the tree but also prevents us from doing a lot of redundant work.
 
 
 3. Processed subtrees: when composite node fails/succeeds, what all needs to happen?
