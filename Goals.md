@@ -14,8 +14,8 @@ Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
 3. Processed subtrees: when composite node fails/succeeds, what all needs to happen?
     1. sequence: stop previously scheduled ticks
 
-4. Can the entire tree be handled with asynchrounous ticks and updates (using cast where call is now, e.g. ticking composite children)?
-5. Can we start the each successive child after running the current child of a composite? (currently, the whole tree is started on initial app startup, but how about starting "on-demand").
+4.  update tree asynchrounously (using cast where call is now, e.g. ticking composite children)
+5. currently, the whole tree is started on initial app startup, but what about starting "on-demand", where we start each successive child after running its predecessor.
 
 
 ### Testing Goals
