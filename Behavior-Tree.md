@@ -3,6 +3,21 @@ are increasingly used in place of finite state machines (FSM's) and other AI
 control architectures due to improved properties of modularity, flexibility,
 reusability, and efficiency of implementation. They enable design/development scalability and efficiency and are a unique combination of state space representation and reasoning (*action-selection decision-scheme, where the user can customize the logic for traversal and lifecycle management*).
 
+
+###### Behavior Trees
+- [CraftAI BT Grammar Basics](https://www.craft.ai/blog/bt-101-behavior-trees-grammar-basics/)
+
+- [Behavior Tree Starter Kit (BTSK)](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter06_The_Behavior_Tree_Starter_Kit.pdf) and corresponding [provided source code](https://github.com/aigamedev/btsk) and in particular [this file](https://github.com/aigamedev/btsk/blob/master/BehaviorTree.cpp).
+
+- [BTSK Video](https://www.youtube.com/watch?v=n4aREFb3SsU)
+
+- [Elixir Behavior Tree](https://github.com/jschomay/elixir-behavior-tree) and the corresponding [elixirconf talk](https://elixirforum.com/t/39-elixirconf-us-2018-behavior-trees-and-battleship-tapping-into-the-power-of-advanced-data-structures-jeff-schomay/16785)
+
+- [Unified BT Framework](http://www.csc.kth.se/~almc/pdf/unified_bt_framework.pdf)
+
+- [Lessons Learned on previous attempts](https://takinginitiative.wordpress.com/tag/behavior-trees/)
+
+
 ## STANDARD DECISION SCHEMES
 
 ### PRIORITIZED-LIST
