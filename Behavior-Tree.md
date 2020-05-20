@@ -4,7 +4,7 @@ control architectures due to improved properties of modularity, flexibility,
 reusability, and efficiency of implementation. They enable design/development scalability and efficiency and are a unique combination of state space representation and reasoning (*action-selection decision-scheme, where the user can customize the logic for traversal and lifecycle management*).
 
 
-###### Behavior Trees
+###### Behavior Tree Resources
 - [CraftAI BT Grammar Basics](https://www.craft.ai/blog/bt-101-behavior-trees-grammar-basics/)
 
 - [Behavior Tree Starter Kit (BTSK)](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter06_The_Behavior_Tree_Starter_Kit.pdf) and corresponding [provided source code](https://github.com/aigamedev/btsk) and in particular [this file](https://github.com/aigamedev/btsk/blob/master/BehaviorTree.cpp).
