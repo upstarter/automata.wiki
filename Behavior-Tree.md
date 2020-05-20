@@ -15,6 +15,8 @@ reusability, and efficiency of implementation. They enable design/development sc
 
 - [Unified BT Framework](http://www.csc.kth.se/~almc/pdf/unified_bt_framework.pdf)
 
+- [Parameterizing BT's](https://people.cs.umass.edu/~fmgarcia/Papers/Parameterizing%20Behavior%20Trees.pdf)
+
 - [Lessons Learned on previous attempts](https://takinginitiative.wordpress.com/tag/behavior-trees/)
 
 
