@@ -23,5 +23,6 @@ In `Automata`, an `Automaton` is an Agent with abstract superpowers. Our core te
     - Processing which is Triggered each heartbeat at the [automata level] to support agent interaction, and any potential network reorganization. Meta-level control is the ability of an agent to optimize its long term performance by choosing and sequencing its deliberation and execution actions appropriately.
 
 ## Automaton
+- An agent with traits and capabilities configured by the designer
 - Belief State
    - A belief state encapsulates the beliefs an agent has about its current state: that is, probability distributions for each variable within the state.
