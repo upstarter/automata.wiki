@@ -3,14 +3,14 @@ Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
 ## Top Goals (things to focus on to finish Behavior Tree (BT) )
 ### Design Goals for Behavior Tree
 
-1. Handling Timeouts: user-configurable at composite and/or component level? It seems both would be useful.
+1. Handling Timeouts: user-configurable at composite and/or component level. It seems both would be useful.
 2. Reactive tree:
-    1. update tree asynchrounously (using cast where call is now, e.g. ticking composite children)
+    1. update tree asynchronously (using cast where call is now, e.g. ticking composite children)
         - provides reactivity since if/when conditions for a previously processed node change it can be re-activated
-        - we acheive reactivity via [monitoring](https://takinginitiative.wordpress.com/tag/behavior-trees/) nodes: Create a new decorator called a “Monitor”. This decorator had an interesting behavior in that when encountering a Monitor decorator, we would evaluate its child node and store the result of that evaluation (just as before) but the monitor would also register itself to a “monitored nodes list”. During async updates after we registered the monitor nodes, we would evaluate all registered monitor nodes in the tree before the tree evaluation step. This simple mechanism allows us to maintain the reactivity of the tree but also prevents us from doing a lot of redundant work.
+        - we achieve reactivity via [monitoring](https://takinginitiative.wordpress.com/tag/behavior-trees/) nodes: Create a new decorator called a “Monitor”. This decorator had an interesting behavior in that when encountering a Monitor decorator, we would evaluate its child node and store the result of that evaluation (just as before) but the monitor would also register itself to a “monitored nodes list”. During async updates after we registered the monitor nodes, we would evaluate all registered monitor nodes in the tree before the tree evaluation step. This simple mechanism allows us to maintain the reactivity of the tree but also prevents us from doing a lot of redundant work.
 
 
-3. Processed subtrees: when composite node fails/succeeds, what all needs to happen?
+3. Processed subtrees: when a composite node fails/succeeds, what all needs to happen?
     1. sequence: stop previously scheduled ticks
 
 4. currently, the whole tree is started on initial app startup, but what about starting "on-demand", where we start each successive child after running its predecessor.
