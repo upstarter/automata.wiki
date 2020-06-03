@@ -1,3 +1,5 @@
+# Work In Progress! May not be up to date, changes as project evolves.
+
 ## High Level Overview
 #### Directory Structure
 ##### `lib/automata/core/automaton`
