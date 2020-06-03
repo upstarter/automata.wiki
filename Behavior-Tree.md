@@ -19,7 +19,6 @@ reusability, and efficiency of implementation. They enable design/development sc
 
 - [Lessons Learned on previous attempts](https://takinginitiative.wordpress.com/tag/behavior-trees/)
 
-
 ## STANDARD DECISION SCHEMES
 
 ### PRIORITIZED-LIST
