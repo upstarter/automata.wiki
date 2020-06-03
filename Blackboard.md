@@ -1,3 +1,11 @@
+###### The Blackboard
+
+- Global Blackboard
+  - all nodes share this knowledge store
+  - the automata will act upon seeing certain data changes in the global blackboard
+- Individual Node Blackboards
+  - node blackboards use protected tables for knowledge sharing – all processes can read, one process has write access
+  - the automaton will act upon seeing certain data changes in the global blackboard
 
 - [Sharing Data in Actions](https://github.com/libgdx/gdx-ai/wiki/Behavior-Trees#using-data-for-inter-task-communication)
 
