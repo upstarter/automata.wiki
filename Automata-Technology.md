@@ -21,13 +21,3 @@
 
 - [Entity, Component, System(ECS) Architecture](https://en.wikipedia.org/wiki/Entity_component_system) and [this](https://www.youtube.com/watch?v=7m37kKZ5ohA&t=336s) excellent Empex talk.
 
-
-###### The Blackboard
-
-- Global Blackboard
-  - all nodes share this knowledge store
-  - the automata will act upon seeing certain data changes in the global blackboard
-- Individual Node Blackboards
-  - node blackboards use protected tables for knowledge sharing – all processes can read, one process has write access
-  - the automaton will act upon seeing certain data changes in the global blackboard
-
