@@ -1,1 +1,1 @@
-We use ExUnit and property based testing.
+We use ExUnit for unit and integration tests, and property-based testing where applicable.
