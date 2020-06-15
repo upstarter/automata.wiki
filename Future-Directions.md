@@ -8,7 +8,7 @@
         1. behavior trees (**current**)
         2. generalized search based (path finding, etc.)
         3. bayesian networks
-    2. RL based ([Predictive State Representations](http://web.eecs.umich.edu/~baveja/Papers/psr.pdf) (macro-actions, options), mdp, pompd, dec-pompd)
+    2. RL based ([Predictive State Representations](http://web.eecs.umich.edu/~baveja/Papers/psr.pdf) (macro-actions, options), dec-pompd)
     3. percept-based (c4 style percepts, etc.)
 
     Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped. (*Optimal Sequential Decisions*, etc.)
