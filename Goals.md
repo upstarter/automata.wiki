@@ -1,7 +1,7 @@
 ## High Level Goal Algorithm
 ```python
 
-While version < 2.0 && <exploring automata level commonalities between the following does not require separating into own mix project> do
+While version < 2.0 && "exploring automata level commonalities between the following does not require separating into own mix project"
   DO Behavior Tree (BT) subsystem to get to version 1.0.
   DO Neuroevolution subsystem to get to version 2.0
 else
