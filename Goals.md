@@ -2,13 +2,13 @@
 ```python
 
 While version < 2.0 && "exploring generality between types is not overly complex"
-  DO Behavior Tree (BT) subsystem to get to version 1.0.
-  DO Neuroevolution subsystem to get to version 2.0
+  EVOLVE Behavior Tree (BT) subsystem to get to version 1.0.
+  EVOLVE Neuroevolution subsystem to get to version 2.0
 else
-  DO Move each automaton type into an umbrella as individual mix projects
+  EVOLVE Move each automaton type into an umbrella as individual mix projects
 
-DO Optimal Sequential Decisions (DEC-POMDP)
-DO Novelty assisted interative evolutionary computation (NA-IEC)
+EVOLVE Optimal Sequential Decisions (DEC-POMDP)
+EVOLVE Novelty assisted interative evolutionary computation (NA-IEC)
 ```
 
 ## BT Goals (things to focus on to finish Behavior Tree (BT) )
