@@ -6,18 +6,15 @@
 1. *Environment*: **State Space** representation options
     1. graphical models
         1. behavior trees (**current**)
-        2. generalized search based (path finding, etc.)
-        3. bayesian networks
+        2. Generalized Probabilistic models
     2. RL based ([Predictive State Representations](http://web.eecs.umich.edu/~baveja/Papers/psr.pdf) (macro-actions, options), dec-pompd)
-    3. percept-based (c4 style percepts, etc.)
-
-    Note that each state-space representation has a corresponding action-selection/mem option so strategies will eventually be grouped. (*Optimal Sequential Decisions*, etc.)
+    3. Neuroevolution
 
 2. *Reasoning*: **Action Selection** capabilities options
     1. utility ai
     2. graphical models (decision trees, bayesian, etc.)
-    3. RL based (bandits, td-learning, deep q-learning)
-    4. c4 cognitive style (percept-trees, percept-memories)
+    3. RL based (bandits, td-learning, q-learning)
+    4. Evolutionary (population-based reasoning)
 3. *Knowledge*: **Working, Short-term and Long-term Memory** options
     1. state spaces (Working Memory)
     2. blackboards
