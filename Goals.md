@@ -1,5 +1,5 @@
 ## High Level Goal Algorithm
-```pseudocode
+```python
 While "generality of unified architectural approach is not overly complex for multiple agents" do
   While "exploring automata level commonalities between the following does not require separating into own mix project" do
     DO Behavior Tree (BT) subsystem to get to version 1.0.
