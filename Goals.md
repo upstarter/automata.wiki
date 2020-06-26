@@ -1,6 +1,14 @@
-Goal #1 is to finish Behavior Tree (BT) to get to version 1.0.
+## High Level Goal Algorithm
+```pseudocode
+While "generality of unified architectural approach is not overly complex" do
+  While "neither of the following needs it's own mix project" do
+    Finish Behavior Tree (BT) subsystem to get to version 1.0.
+    Finish Neuroevolution subsystem to get to version 2.0
+  Optimal Sequential Decisions (DEC-POMDP)
+  Novelty-assisted interative evolutionary computation (NA-IEC)
+```
 
-## Top Goals (things to focus on to finish Behavior Tree (BT) )
+## BT Goals (things to focus on to finish Behavior Tree (BT) )
 ### Design Goals for Behavior Tree
 
 1. Handling Timeouts: user-configurable at composite and/or component level. It seems both would be useful.
