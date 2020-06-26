@@ -1,14 +1,14 @@
 ## High Level Goal Algorithm
 ```python
-While "generality of unified architectural approach is not overly complex for multiple agents" do
-  While "exploring automata level commonalities between the following does not require separating into own mix project" do
-    DO Behavior Tree (BT) subsystem to get to version 1.0.
-    DO Neuroevolution subsystem to get to version 2.0
-  else
-    DO Move each automaton type into an umbrella as individual mix projects
 
-  DO Optimal Sequential Decisions (DEC-POMDP)
-  DO Novelty assisted interative evolutionary computation (NA-IEC)
+While version < 2.0 && <exploring automata level commonalities between the following does not require separating into own mix project> do
+  DO Behavior Tree (BT) subsystem to get to version 1.0.
+  DO Neuroevolution subsystem to get to version 2.0
+else
+  DO Move each automaton type into an umbrella as individual mix projects
+
+DO Optimal Sequential Decisions (DEC-POMDP)
+DO Novelty assisted interative evolutionary computation (NA-IEC)
 ```
 
 ## BT Goals (things to focus on to finish Behavior Tree (BT) )
