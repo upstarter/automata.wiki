@@ -1,11 +1,14 @@
 ## High Level Goal Algorithm
 ```pseudocode
-While "generality of unified architectural approach is not overly complex" do
-  While "neither of the following needs it's own mix project" do
-    Finish Behavior Tree (BT) subsystem to get to version 1.0.
-    Finish Neuroevolution subsystem to get to version 2.0
-  Optimal Sequential Decisions (DEC-POMDP)
-  Novelty-assisted interative evolutionary computation (NA-IEC)
+While "generality of unified architectural approach is not overly complex for multiple agents" do
+  While "exploring automata level commonalities between the following does not require separating into own mix project" do
+    DO Behavior Tree (BT) subsystem to get to version 1.0.
+    DO Neuroevolution subsystem to get to version 2.0
+  else
+    Separate automata into seperate mix projects
+
+  DO Optimal Sequential Decisions (DEC-POMDP)
+  DO Novelty-assisted interative evolutionary computation (NA-IEC)
 ```
 
 ## BT Goals (things to focus on to finish Behavior Tree (BT) )
