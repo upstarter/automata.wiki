@@ -8,7 +8,7 @@ While "generality of unified architectural approach is not overly complex for mu
     Separate automata into seperate mix projects
 
   DO Optimal Sequential Decisions (DEC-POMDP)
-  DO Novelty-assisted interative evolutionary computation (NA-IEC)
+  DO Novelty assisted interative evolutionary computation (NA-IEC)
 ```
 
 ## BT Goals (things to focus on to finish Behavior Tree (BT) )
