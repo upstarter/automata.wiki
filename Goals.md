@@ -2,7 +2,7 @@
 ```python
 
 While version < 2.0 && "exploring generality between types is not overly complex"
-  EVOLVE Behavior Tree (BT) subsystem to get to version 1.0.
+  EVOLVE Behavior Tree (BT) subsystem to get to version 1.0
   EVOLVE Neuroevolution subsystem to get to version 2.0
 else
   MOVE each automaton type into an umbrella as individual mix projects
