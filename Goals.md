@@ -5,7 +5,7 @@ While "generality of unified architectural approach is not overly complex for mu
     DO Behavior Tree (BT) subsystem to get to version 1.0.
     DO Neuroevolution subsystem to get to version 2.0
   else
-    Separate automata into seperate mix projects
+    DO Move each automaton type into an umbrella as individual mix projects
 
   DO Optimal Sequential Decisions (DEC-POMDP)
   DO Novelty assisted interative evolutionary computation (NA-IEC)
