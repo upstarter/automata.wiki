@@ -5,7 +5,7 @@ While version < 2.0 && "exploring generality between types is not overly complex
   EVOLVE Behavior Tree (BT) subsystem to get to version 1.0.
   EVOLVE Neuroevolution subsystem to get to version 2.0
 else
-  EVOLVE Move each automaton type into an umbrella as individual mix projects
+  MOVE each automaton type into an umbrella as individual mix projects
 
 EVOLVE Optimal Sequential Decisions (DEC-POMDP)
 EVOLVE Novelty assisted interative evolutionary computation (NA-IEC)
