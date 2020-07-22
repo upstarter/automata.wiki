@@ -1,0 +1,1 @@
+With the use of A/B Testing, two major challenges are faced by the online subscription industry today, i.e., to maximize conversions of trial users while testing product variants and to address ever-changing user preferences. Multi-armed Bandit Algorithms are a robust alternative to conventional A/B testing,
