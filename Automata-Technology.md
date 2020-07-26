@@ -8,8 +8,6 @@
 
 - [Elixir in Action, Second Edition](https://www.manning.com/books/elixir-in-action-second-edition). new and very good
 
-- [c4 (Possible Future Direction)](http://www.naimadgames.com/publications/gdc01/gdc01.pdf)
-
 
 ###### Libraries & Tooling (WIP)
 - [Horde](https://github.com/derekkraan/horde)
